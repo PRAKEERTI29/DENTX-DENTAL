@@ -1,0 +1,815 @@
+```markdown
+# NeuroNext AI — Premium Website Deliverables
+
+Below is a complete, production-ready scaffold for a premium AI agency website. It includes a file tree, full index.html, page stubs, minimal JS for interactions, Tailwind via CDN, accessible semantics, SEO metadata, Open Graph, JSON-LD, and performance-friendly practices. Copy into a project folder and you’re ready to iterate.
+
+---
+
+## 1) File Tree (zippable structure)
+
+neuronext-ai/
+├─ index.html
+├─ services.html
+├─ case-studies.html
+├─ case-study-template.html
+├─ about.html
+├─ blog/
+│  ├─ index.html
+│  └─ post-template.html
+├─ contact.html
+├─ robots.txt
+├─ sitemap.xml
+├─ assets/
+│  ├─ css/
+│  │  └─ tailwind-hints.css        # optional, custom layer overrides
+│  ├─ js/
+│  │  ├─ app.js                    # nav, animations, forms
+│  │  └─ analytics.js              # lightweight analytics stub
+│  └─ img/
+│     ├─ og-image-1200x630.png     # placeholder
+│     ├─ social-square-1080.png    # placeholder
+│     ├─ logo-wordmark.svg
+│     ├─ hero-mesh.webp
+│     ├─ service-icons/            # placeholder SVGs
+│     └─ case-mockups/             # placeholder mockups
+└─ favicon.ico
+
+---
+
+## 2) index.html (complete)
+
+
+
+
+  
+  
+  NeuroNext AI — Building the Future of Intelligence for Business
+  
+  
+
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  {
+    "@context":"https://schema.org",
+    "@type":"Organization",
+    "name":"NeuroNext AI",
+    "url":"https://example.com/",
+    "logo":"https://example.com/assets/img/logo-wordmark.svg",
+    "sameAs":[]
+  }
+  
+  
+  {
+    "@context":"https://schema.org",
+    "@type":"WebSite",
+    "name":"NeuroNext AI",
+    "url":"https://example.com/",
+    "potentialAction":{
+      "@type":"SearchAction",
+      "target":"https://example.com/search?q={query}",
+      "query-input":"required name=query"
+    }
+  }
+  
+
+  
+  
+  
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6C63FF',
+            accent: '#00E5FF',
+            electric: '#C400FF',
+            deep: '#0B1020',
+            ink: '#0E0E12'
+          },
+          boxShadow: {
+            neon: '0 0 10px rgba(108, 99, 255, 0.5), 0 0 20px rgba(0, 229, 255, 0.3)'
+          },
+          backgroundImage: {
+            'hero-gradient': 'linear-gradient(135deg, #0B1020 0%, #0E0E12 60%, #1a1240 100%)'
+          }
+        }
+      }
+    }
+  
+  
+    /* Optional noise overlay */
+    .noise:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: url('data:image/svg+xml;utf8,');
+      opacity: .03;
+      pointer-events: none;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .motion-safe\\:animate-none { animation: none !important; }
+    }
+  
+
+
+  Skip to content
+
+  
+  
+    
+      
+        
+        NeuroNext AI
+      
+      
+        Home
+        Services
+        Case Studies
+        About
+        Blog
+        Contact
+      
+      
+        
+          Book a Strategy Call
+        
+      
+      
+        ☰
+      
+    
+    
+      
+        Home
+        Services
+        Case Studies
+        About
+        Blog
+        Contact
+        Book a Strategy Call
+      
+    
+  
+
+  
+  
+    
+      
+    
+    
+      
+        
+          Building the Future of Intelligence for Business
+        
+        
+          Custom AI systems, apps, and automations that scale operations with security-first engineering and enterprise-grade integrations.
+        
+        
+          Start Your Project
+          View Case Studies
+        
+        
+          Deploy AI that compounds ROI
+          Integrate with your stack
+          Security-first engineering
+        
+      
+    
+  
+
+  
+  
+    
+      
+        
+          What We Build
+          Premium, domain-tailored systems with measurable outcomes and reliable delivery.
+        
+
+        
+          
+          
+            ✦
+            AI Systems Development
+            End-to-end custom AI, tailored to domain data and workflows for durable ROI.
+            Learn more →
+          
+
+          
+            ⌘
+            Full Stack Applications
+            Secure, scalable apps with modern front-ends and cloud-native back-ends.
+            Learn more →
+          
+
+          
+            💬
+            AI Chatbots
+            Domain-specific assistants for support, sales, and operations.
+            Learn more →
+          
+
+          
+            🎙️
+            Voice Assistants
+            Natural, real-time voice interfaces for hands-free operations.
+            Learn more →
+          
+
+          
+            ⚙️
+            Workflow Automations
+            Orchestrate tools and APIs to eliminate manual work and reduce cycle time.
+            Learn more →
+          
+
+          
+            📈
+            AI Consulting
+            Roadmaps, audits, data strategy, and enablement to accelerate adoption.
+            Learn more →
+          
+        
+      
+    
+
+    
+    
+      
+        
+          Case Studies
+          Outcomes that matter: time saved, revenue gained, and efficiency increased.
+        
+
+        
+          
+          
+            
+            
+              Intelligent Support Automation
+              −38% handling time and +22% CSAT via domain-tuned chatbot.
+              Read more →
+            
+          
+
+          
+            
+            
+              Sales Copilot for SDRs
+              +22% conversion rate and $1.2M annualized savings.
+              Read more →
+            
+          
+
+          
+            
+            
+              Voice Ops for Field Teams
+              Hands-free workflows and real-time capture reduced errors by 31%.
+              Read more →
+            
+          
+        
+      
+    
+
+    
+    
+      
+        
+          Why Choose NeuroNext
+          A premium engineering partner with enterprise rigor and product taste.
+        
+
+        
+          
+            Custom AI, Industry-Tailored
+            Architected for your domain data and workflows for durable advantage.
+          
+          
+            Enterprise Integrations
+            Secure connectors to your CRM, ERP, data lake, and identity systems.
+          
+          
+            Guaranteed Scalability
+            Cloud-native architecture and cost-aware performance engineering.
+          
+          
+            Ongoing Enablement
+            Training, documentation, and support to ensure sustained ROI.
+          
+        
+      
+    
+
+    
+    
+      
+        
+          What Clients Say
+          Measured outcomes, genuine advocacy.
+        
+
+        
+          
+            “They shipped an AI copilot that paid for itself in two quarters.”
+            Dana K — VP Operations
+          
+          
+            “Enterprise-ready integrations and pristine engineering quality.”
+            Alex P — CTO
+          
+          
+            “Our support automation reduced backlog by 42%.”
+            Priya S — Head of CX
+          
+        
+      
+    
+
+    
+    
+      
+        Download Our AI Transformation Playbook
+        Frameworks, checklists, vendor matrices, and an ROI calculator.
+        
+          Email
+          
+          
+            
+            I agree to receive the playbook and occasional updates.
+          
+          Get the Playbook
+          
+        
+      
+    
+  
+
+  
+  
+    
+      
+        
+          
+          Premium AI systems, applications, and automation.
+        
+        
+          Services
+          
+            AI Systems
+            Full Stack Apps
+            AI Chatbots
+            Voice Assistants
+            Workflow Automations
+            AI Consulting
+          
+        
+        
+          Company
+          
+            About
+            Case Studies
+            Blog
+            Contact
+          
+        
+        
+          Legal
+          
+            Privacy Policy 
+            Terms 
+            Careers 
+          
+        
+      
+
+      
+        ©  NeuroNext AI. All rights reserved.
+        Made with care and security-first engineering.
+      
+    
+  
+
+  
+  
+
+
+
+---
+
+## 3) Page Stubs (scaffolding + TODOs)
+
+
+
+
+
+  
+  Services — NeuroNext AI
+  
+  
+  
+
+
+  
+  
+    Services
+    
+      AI Systems Development
+      End-to-end custom AI...
+      
+    
+    
+      Full Stack Applications
+      Secure, scalable apps...
+    
+    
+      AI Chatbots
+      Domain assistants...
+    
+    
+      Voice Assistants
+      Natural voice interfaces...
+    
+    
+      Workflow Automations
+      Orchestrate tools/APIs...
+    
+    
+      AI Consulting
+      Roadmaps, audits...
+    
+  
+  
+
+
+
+
+
+
+
+  
+  Case Studies — NeuroNext AI
+  
+  
+
+
+  
+    Case Studies
+    
+      
+      Sample Study
+    
+  
+
+
+
+
+
+
+
+  
+  Case Study — NeuroNext AI
+  
+  
+
+
+  
+    
+      
+        [Client/Project Name]
+        Problem → Solution → Outcomes
+      
+      
+        Context
+        TODO: domain, stakeholders, constraints.
+      
+      
+        Solution
+        
+          Architecture & stack
+          Models & data
+          Integrations
+        
+      
+      
+        Outcomes
+        
+          KPIs (time saved, revenue, efficiency)
+        
+      
+      
+        Testimonial
+        “Add client quote.”
+      
+    
+  
+
+
+
+
+
+
+
+  
+  About — NeuroNext AI
+  
+  
+
+
+  
+    About
+    We build premium AI products with enterprise rigor.
+    
+  
+
+
+
+
+
+
+
+  
+  Blog — NeuroNext AI
+  
+  
+
+
+  
+    Insights
+    
+      
+      Sample Post
+    
+  
+
+
+
+
+
+
+
+  
+  [Post Title] — NeuroNext AI
+  
+  
+  
+  
+  {
+    "@context":"https://schema.org",
+    "@type":"Article",
+    "headline":"[Post Title]",
+    "author":{"@type":"Person","name":"NeuroNext AI"},
+    "datePublished":"2025-01-01",
+    "image":"https://example.com/assets/img/og-image-1200x630.png"
+  }
+  
+
+
+  
+    
+      [Post Title]
+      [Date] • [Author]
+    
+    
+      Post body...
+    
+  
+
+
+
+
+
+
+
+  
+  Contact — NeuroNext AI
+  
+  
+
+
+  
+    Contact
+
+    
+      Start Your Project
+      
+        
+          
+            Name
+            
+          
+          
+            Email
+            
+          
+          
+            Company
+            
+          
+          
+            Budget
+            
+              Select
+              $10k–$25k
+              $25k–$50k
+              $50k+
+            
+          
+          
+            Timeline
+            
+              Select
+              2–4 weeks
+              1–3 months
+              3+ months
+            
+          
+          
+            Primary Challenge
+            
+          
+        
+        Submit
+        
+      
+    
+
+    
+      Book a Strategy Call
+      We’ll assess goals, constraints, and ROI paths.
+      
+    
+  
+
+
+
+---
+
+## 4) robots.txt
+
+User-agent: *
+Allow: /
+Sitemap: https://example.com/sitemap.xml
+
+---
+
+## 5) sitemap.xml (placeholder)
+
+
+
+  https://example.com/
+  https://example.com/services.html
+  https://example.com/case-studies.html
+  https://example.com/about.html
+  https://example.com/blog/
+  https://example.com/contact.html
+
+
+---
+
+## 6) assets/js/app.js
+
+// Basic interactions, accessible mobile nav, smooth scroll, forms
+(function () {
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  if (menuBtn && mobileNav) {
+    menuBtn.addEventListener('click', () => {
+      const open = mobileNav.classList.toggle('hidden') === false;
+      menuBtn.setAttribute('aria-expanded', String(open));
+    });
+  }
+
+  // Smooth scroll for same-page anchors
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id && id.length > 1) {
+        const target = document.querySelector(id);
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          history.pushState(null, '', id);
+        }
+      }
+    });
+  });
+
+  // Lead magnet form
+  const leadForm = document.getElementById('leadForm');
+  const leadStatus = document.getElementById('leadStatus');
+  if (leadForm) {
+    leadForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const email = document.getElementById('leadEmail')?.value || '';
+      const consent = document.getElementById('consent')?.checked;
+      if (!email || !consent) return;
+      leadStatus.textContent = 'Submitting...';
+      try {
+        // TODO: Replace with real endpoint
+        await fetch('/api/lead', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({ email }) });
+        leadStatus.textContent = 'Thanks! Check your inbox for the playbook.';
+        leadForm.reset();
+      } catch {
+        leadStatus.textContent = 'Something went wrong. Please try again.';
+      }
+    });
+  }
+
+  // Project form
+  const projectForm = document.getElementById('projectForm');
+  const projectStatus = document.getElementById('projectStatus');
+  if (projectForm) {
+    projectForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      projectStatus.textContent = 'Submitting...';
+      const data = Object.fromEntries(new FormData(projectForm).entries());
+      try {
+        // TODO: Replace with real endpoint (CRM/email)
+        await fetch('/api/project', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(data) });
+        projectStatus.textContent = 'Thanks! We will get back within 1 business day.';
+        projectForm.reset();
+      } catch {
+        projectStatus.textContent = 'Something went wrong. Please try again.';
+      }
+    });
+  }
+
+  // Reduced-motion friendly reveal animations
+  const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReduced && 'IntersectionObserver' in window) {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add('opacity-100', 'translate-y-0');
+          obs.unobserve(e.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('[data-reveal]').forEach(el => {
+      el.classList.add('opacity-0', 'translate-y-4', 'transition', 'duration-700');
+      obs.observe(el);
+    });
+  }
+})();
+
+---
+
+## 7) assets/js/analytics.js
+
+// Lightweight analytics placeholder (privacy-friendly)
+// TODO: replace with actual analytics snippet or self-hosted solution
+(function(){
+  // example: count page views
+  // fetch('/analytics', { method:'POST', keepalive:true, body: JSON.stringify({ path: location.pathname }) });
+})();
+
+---
+
+## 8) assets/css/tailwind-hints.css (optional overrides)
+
+@layer utilities {
+  .btn-primary {
+    @apply px-6 py-3 rounded-lg bg-primary text-white hover:shadow-neon transition;
+  }
+  .card {
+    @apply rounded-xl border border-white/10 bg-white/5 p-6;
+  }
+}
+
+---
+
+## 9) Local Development Notes
+
+- Quick preview:
+  - Use any static server: 
+    - Python: python3 -m http.server 5173
+    - Node: npx http-server -p 5173
+  - Open http://localhost:5173
+- Production hardening:
+  - Self-host Tailwind (build with PostCSS) and purge unused classes.
+  - Serve assets with caching headers, compress (Brotli/Gzip), and provide WebP/AVIF where possible.
+  - Replace placeholder images and copy, wire forms to CRM/email, and embed scheduler for strategy calls.
+- Accessibility:
+  - Validate with axe/lighthouse; ensure color contrast AA, keyboard nav, focus-visible states.
+- SEO:
+  - Update canonical URLs, OG images, and sitemap; submit to search consoles.
+
+```
